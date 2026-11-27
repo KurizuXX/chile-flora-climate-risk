@@ -1,0 +1,126 @@
+Codigo_Piso,Nombre_Piso,Superficie_modelada_(km2),2050_26_Reducción_(km2),2050_26_Estable_(km2),2050_26_Expansión_(km2),2050_85_Reducción_(km2),2050_85_Estable_(km2),2050_85_Expansión_(km2),2050_26_Reducción_(%),2050_26_Estable_(%),2050_26_Expansión_(%),2050_85_Reducción_(%),2050_85_Estable_(%),2050_85_Expansión_(%)
+P1,Desierto tropical interior con vegetación escasa,100270,20507,79763,14416,44260,56010,9585,20.45,79.55,14.38,44.14,55.86,9.56
+P2,Dunas tropicales costeras de Tillandsia landbeckii - T. marconae,31112,22238,8874,5184,30206,906,4141,71.48,28.52,16.66,97.09,2.91,13.31
+P3,Herbazal efímero tropical costero de Nolana adansonii - N. lycioides,9801,3015,6786,26976,6889,2912,32957,30.76,69.24,275.24,70.29,29.71,336.26
+P4,Matorral desértico tropical interior Malesherbia auristipulata - Tarasa operculata,1770,1401,369,1045,1770,0,2120,79.15,20.85,59.04,100.00,0.00,119.77
+P5,Matorral desértico tropical interior de Atriplex atacamensis - Tessaria absinthioides,28364,18313,10051,29007,27604,760,18217,64.56,35.44,102.27,97.32,2.68,64.23
+P6,Matorral desértico tropical costero de Nolana sedifolia / Eulychnia iquiquensis,16311,7642,8669,9056,11397,4914,6164,46.85,53.15,55.52,69.87,30.13,37.79
+P7,Matorral desértico tropical-mediterráneo costero de Ephedra breana / Eulychnia iquiquensis,15174,10421,4753,4848,14236,938,2396,68.68,31.32,31.95,93.82,6.18,15.79
+P8,Matorral desértico tropical-mediterráneo costero de Copiapoa boliviana - Heliotropium pycnophyllum,4369,1579,2790,9432,3102,1267,12899,36.14,63.86,215.88,71.00,29.00,295.24
+P9,Matorral desértico mediterráneo costero de Gypothamnium pinifolium - Heliotropium pycnophyllum,10322,1280,9042,27799,4666,5656,47120,12.40,87.60,269.32,45.20,54.80,456.50
+P10,Matorral desértico mediterráneo costero de Euphorbia lactiflua / Eulychnia iquiquensis,4235,2588,1647,8308,3291,944,13453,61.11,38.89,196.17,77.71,22.29,317.66
+P11,Matorral desértico mediterráneo costero de Euphorbia lactiflua / Eulychnia saint-pieana,8991,4847,4144,4442,6500,2491,3404,53.91,46.09,49.40,72.29,27.71,37.86
+P12,Matorral desértico mediterráneo interior de Oxyphyllum ulicinum - Gymnophyton foliosum,21417,16489,4928,9189,19733,1684,10265,76.99,23.01,42.91,92.14,7.86,47.93
+P13,Matorral desértico mediterráneo costero de Heliotropium floridum - Atriplex clivicola,4694,81,4613,24111,278,4416,35052,1.73,98.27,513.66,5.92,94.08,746.74
+P14,Matorral desértico mediterráneo costero de Oxalis virgosa / Eulychnia breviflora,6114,5733,381,8057,5770,5770,7357,93.77,6.23,131.78,94.37,94.37,120.33
+P15,Matorral desértico tropical-mediterráneo interior de Skytanthus acutus - Atriplex deserticola,44178,24829,19349,14405,30227,13951,12077,56.20,43.80,32.61,68.42,31.58,27.34
+P16,Matorral desértico tropical interior de Huidobria chilensis - Nolana leptophylla,13267,10670,2597,2832,12821,446,1262,80.43,19.57,21.35,96.64,3.36,9.51
+P17,Matorral desértico mediterráneo costero de Oxalis virgosa - Heliotropium stenophyllum,9142,1911,7231,11766,4916,4226,11079,20.90,79.10,128.70,53.77,46.23,121.19
+P18,Matorral desértico mediterráneo interior de Adesmia argentea - Bulnesia chilensis,31678,14651,17027,20039,11477,20201,32694,46.25,53.75,63.26,36.23,63.77,103.21
+P19,Matorral desértico mediterráneo interior de Heliotropium stenophyllum - Flourensia thurifera,15443,6986,8457,14780,4498,10945,14190,45.24,54.76,95.71,29.13,70.87,91.89
+P20,Matorral desértico mediterráneo interior de Flourensia thurifera - Colliguaja odorifera,26804,12185,14619,18055,14046,14046,43993,45.46,54.54,67.36,52.40,52.40,164.13
+P21,Matorral desértico mediterráneo costero de Bahia ambrosioides / Puya chilensis,3545,2122,1423,6828,43,3502,3826,59.86,40.14,192.61,1.21,98.79,107.93
+P22,Matorral bajo desértico tropical interior de Adesmia atacamensis - Cistanthe salsoloides,60823,31716,29107,8656,49347,11476,7615,52.14,47.86,14.23,81.13,18.87,12.52
+P23,Matorral bajo desértico tropical andino de Atriplex imbricata - Acantholippia deserticola,39419,21316,18103,15224,33457,5962,8662,54.08,45.92,38.62,84.88,15.12,21.97
+P24,Matorral bajo desértico tropical interior de Nolana leptophylla - Cistanthe salsoloides,46635,25385,21250,9933,31911,14724,16878,54.43,45.57,21.30,68.43,31.57,36.19
+P25,Matorral bajo desértico tropical-mediterráneo andino de Atriplex imbricata,54637,26472,28165,10768,34622,20015,11895,48.45,51.55,19.71,63.37,36.63,21.77
+P26,Matorral bajo desértico mediterráneo andino de Senecio proteus - Haplopappus baylahuen,10675,6276,4399,12081,6390,4285,18189,58.79,41.21,113.17,59.86,40.14,170.39
+P27,Matorral espinoso mediterráneo interior de Trevoa quinquinervia - Colliguaja odorifera,16710,7529,9181,3711,11009,5701,5584,45.06,54.94,22.21,65.88,34.12,33.42
+P28,Matorral espinoso mediterráneo interior de Puya coerulea - Colliguaja odorifera,10441,4427,6014,15425,6485,3956,28425,42.40,57.60,147.73,62.11,37.89,272.24
+P29,Bosque espinoso tropical interior de Prosopis tamarugo / Tessaria absinthiodes,10780,9207,1573,12963,10718,62,3237,85.41,14.59,120.25,99.42,0.58,30.03
+P30,Bosque espinoso tropical interior de Geoffroea decorticans - Prosopis alba,27857,5235,22622,8562,12995,14862,12508,18.79,81.21,30.74,46.65,53.35,44.90
+P31,Bosque espinoso tropical andino de Browningia candelaris - Corryocactus brevistylus,8782,4983,3799,4740,7913,869,10294,56.74,43.26,53.97,90.10,9.90,117.22
+P32,Bosque espinoso mediterráneo interior de Acacia caven - Prosopis chilensis,31242,8812,22430,8634,16047,15195,13214,28.21,71.79,27.64,51.36,48.64,42.30
+P33,Bosque espinoso mediterráneo andino de Acacia caven / Baccharis paniculata,10241,7880,2361,3869,9516,725,4471,76.95,23.05,37.78,92.92,7.08,43.66
+P34,Bosque espinoso mediterráneo costero de Acacia caven - Maytenus boaria,17694,662,17032,6579,6728,10966,9815,3.74,96.26,37.18,38.02,61.98,55.47
+P35,Bosque espinoso mediterráneo interior de Acacia caven - Lithraea caustica,22883,12055,10828,3410,19405,3478,15096,52.68,47.32,14.90,84.80,15.20,65.97
+P36,Matorral arborescente esclerofilo mediterráneo costero de Peumus boldus - Schinus latifolia,14603,3089,11514,6650,2719,11884,3757,21.15,78.85,45.54,18.62,81.38,25.73
+P37,Matorral arborescente esclerofilo mediterráneo interior Quillaja saponaria / Porlieria chilensis,20870,8988,11882,4053,13079,7791,5783,43.07,56.93,19.42,62.67,37.33,27.71
+P38,Bosque esclerofilo mediterráneo andino de Kageneckia angustifolia / Guindilia trinervis,20870,8284,23337,18664,12576,19045,48147,39.69,111.82,89.43,60.26,91.26,230.70
+P39,Bosque esclerofilo mediterráneo costero de Cryptocarya alba - Peumus boldus,32968,19409,13559,7168,26281,6687,8881,58.87,41.13,21.74,79.72,20.28,26.94
+P40,Bosque esclerofilo mediterráneo costero de Lithraea caustica - Cryptocarya alba,20066,5397,14669,7601,8833,11233,6786,26.90,73.10,37.88,44.02,55.98,33.82
+P41,Bosque esclerofilo mediterráneo andino de Quillaja saponaria - Lithraea caustica,33457,17978,15479,6626,23997,9460,9498,53.73,46.27,19.80,71.72,28.28,28.39
+P42,Bosque esclerofilo mediterráneo costero de Lithraea caustica - Azara integrifolia,33037,7797,25240,15838,18667,14370,32204,23.60,76.40,47.94,56.50,43.50,97.48
+P43,Bosque esclerofilo mediterráneo interior de Lithraea caustica - Peumus boldus,58284,9765,48519,8636,29720,28564,27793,16.75,83.25,14.82,50.99,49.01,47.69
+P44,Bosque esclerofilo mediterráneo andino de Lithraea caustica - Lomatia hirsuta,17677,12459,5218,3450,15916,1761,10151,70.48,29.52,19.52,90.04,9.96,57.42
+P45,Bosque esclerofilo psamófilo mediterráneo interior de Quillaja saponaria / Fabiana imbricata,19106,7223,11883,12245,16596,2510,23560,37.80,62.20,64.09,86.86,13.14,123.31
+P46,Bosque caducifolio mediterráneo costero de Nothofagus macrocarpa / Ribes punctatum,13737,5034,8703,8715,7217,6520,19652,36.65,63.35,63.44,52.54,47.46,143.06
+P47,Bosque caducifolio mediterráneo interior de Nothofagus obliqua - Cryptocarya alba,50772,23059,27713,21504,41780,8992,45782,45.42,54.58,42.35,82.29,17.71,90.17
+P48,Bosque caducifolio mediterráneo-templado andino de Nothofagus obliqua - Austrocedrus chilensis,21879,4718,17161,8458,5466,16413,19031,21.56,78.44,38.66,24.98,75.02,86.98
+P49,Bosque caducifolio mediterráneo costero de Nothofagus glauca - Azara petiolaris,12075,3565,8510,2395,10598,1477,18303,29.52,70.48,19.83,87.77,12.23,151.58
+P50,Bosque caducifolio mediterráneo costero de Nothofagus glauca - Persea lingue,16454,5136,11318,2196,12537,3917,20882,31.21,68.79,13.35,76.19,23.81,126.91
+P51,Bosque caducifolio mediterráneo andino de Nothofagus glauca - N. obliqua,16156,5861,10295,4600,10320,5836,15780,36.28,63.72,28.47,63.88,36.12,97.67
+P52,Bosque caducifolio mediterráneo costero de Nothofagus obliqua - Gomortega keule,26534,2190,24344,9179,17989,8545,24651,8.25,91.75,34.59,67.80,32.20,92.90
+P53,Bosque caducifolio mediterráneo de Nothofagus obliqua - Persea lingue,37122,22776,14346,16037,33674,3448,29782,61.35,38.65,43.20,90.71,9.29,80.23
+P54,Bosque caducifolio templado de Nothofagus obliqua - Laurelia sempervirens,66239,33855,32384,25038,58439,7800,43994,51.11,48.89,37.80,88.22,11.78,66.42
+P55,Bosque mixto mediterráneo-templado costero de Nothofagus dombeyi - N. obliqua,21590,11272,10318,11100,17997,3593,16293,52.21,47.79,51.41,83.36,16.64,75.47
+P56,Bosque caducifolio templado costero de Nothofagus alpina - Persea lingue,9674,7601,2073,6978,8876,798,16145,78.57,21.43,72.13,91.75,8.25,166.89
+P57,Bosque caducifolio mediterráneo-templado andino de Nothofagus alpina - N. obliqua,10413,2119,8294,2257,3727,6686,4140,20.35,79.65,21.67,35.79,64.21,39.76
+P58,Bosque caducifolio templado andino de Nothofagus alpina - Dasyphyllum diacanthoides,44744,17047,27697,15629,28668,16076,18523,38.10,61.90,34.93,64.07,35.93,41.40
+P59,Bosque caducifolio templado andino de Nothofagus alpina - N. dombeyi,49259,18725,30534,12106,31431,17828,16346,38.01,61.99,24.58,63.81,36.19,33.18
+P60,Bosque caducifolio mediterráneo-templado andino de Nothofagus pumilio - N. obliqua,21262,5583,15679,6044,7103,14159,11055,26.26,73.74,28.43,33.41,66.59,51.99
+P61,Bosque caducifolio templado andino de Nothofagus pumilio - Araucaria araucana,33956,12789,21167,10502,20616,13340,17460,37.66,62.34,30.93,60.71,39.29,51.42
+P62,Bosque caducifolio templado andino de Nothofagus pumilio / Drimys andina,57399,17464,39935,10066,34458,22941,12588,30.43,69.57,17.54,60.03,39.97,21.93
+P63,Bosque caducifolio templado andino de Nothofagus pumilio / Berberis ilicifolia,95438,22869,72569,28292,46579,48859,31209,23.96,76.04,29.64,48.81,51.19,32.70
+P64,Bosque caducifolio templado andino de Nothofagus pumilio / Azara alpina,27684,10493,17191,5146,16563,11121,10562,37.90,62.10,18.59,59.83,40.17,38.15
+P65,Bosque caducifolio templado andino de Nothofagus pumilio / Ribes cucullatum,112215,45726,66489,8208,76148,36067,18695,40.75,59.25,7.31,67.86,32.14,16.66
+P66,Bosque caducifolio templado-antiboreal andino de Nothofagus pumilio / Maytenus disticha,71034,25159,45875,16446,48106,22928,14971,35.42,64.58,23.15,67.72,32.28,21.08
+P67,Matorral caducifolio templado andino de Nothofagus antarctica,110083,48023,62060,9198,79968,30115,12368,43.62,56.38,8.36,72.64,27.36,11.24
+P68,Matorral caducifolio templado andino de Nothofagus antarctica / Empetrum rubrum,88167,33442,54725,14548,48794,39373,26674,37.93,62.07,16.50,55.34,44.66,30.25
+P69,Matorral arborescente caducifolio mediterráneo-templado oriental de Nothofagus antarctica / Berberis microphylla,59435,12817,46618,39400,31406,28029,48565,21.56,78.44,66.29,52.84,47.16,81.71
+P70,Matorral arborescente caducifolio templado-antiboreal andino de Nothofagus antarctica / Chiliotrichum diffusum,43198,7498,35700,25100,14830,28368,19700,17.36,82.64,58.10,34.33,65.67,45.60
+P71,Bosque laurifolio templado costero de Aextoxicon punctatum - Laurelia sempervirens,10028,274,9754,22881,9928,100,21939,2.73,97.27,228.17,99.00,1.00,218.78
+P72,Bosque laurifolio templado costero de Weinmannia trichosperma - Laureliopsis philippiana,24886,5715,19171,21354,13179,11707,34673,22.96,77.04,85.81,52.96,47.04,139.33
+P73,Bosque laurifolio templado interior de Nothofagus dombeyi - Eucryphia cordifolia,96321,19799,76522,40410,48573,47748,62083,20.56,79.44,41.95,50.43,49.57,64.45
+P74,Bosque resinoso templado costero de Araucaria araucana,6402,4455,1947,5076,6179,223,6193,69.59,30.41,79.29,96.52,3.48,96.74
+P75,Bosque resinoso templado andino de Araucaria araucana - Nothofagus dombeyi,20182,8417,11765,4876,13924,6258,5766,41.71,58.29,24.16,68.99,31.01,28.57
+P76,Bosque resinoso mediterráneo-templado andino de Araucaria araucana / Festuca scabriuscula,6743,773,5970,4776,2345,4398,7426,11.46,88.54,70.83,34.78,65.22,110.13
+P77,Bosque resinoso templado costero de Fitzroya cupressoides,14553,6843,7710,17920,10776,3777,25773,47.02,52.98,123.14,74.05,25.95,177.10
+P78,Bosque resinoso templado andino de Fitzroya cupressoides,51319,13105,38214,8697,29253,22066,9995,25.54,74.46,16.95,57.00,43.00,19.48
+P79,Bosque resinoso templado costero de Pilgerodendron uviferum - Tepualia stipularis,12405,6297,6108,28617,10629,1776,38288,50.76,49.24,230.69,85.68,14.32,308.65
+P80,Bosque resinoso templado costero de Pilgerodendron uviferum / Astelia pumila,27983,19605,8378,4752,19596,8387,16930,70.06,29.94,16.98,70.03,29.97,60.50
+P81,Bosque siempreverde templado andino de Nothofagus dombeyi / Gaultheria phillyreifolia,29682,16984,12698,3519,26290,3392,4615,57.22,42.78,11.86,88.57,11.43,15.55
+P82,Bosque siempreverde templado andino de Nothofagus dombeyi - Saxegothaea conspicua,43781,14103,29678,11598,29992,13789,11990,32.21,67.79,26.49,68.50,31.50,27.39
+P83,Bosque siempreverde templado andino de Austrocedrus chilensis - Nothofagus dombeyi,19248,6374,12874,12754,11422,7826,18136,33.12,66.88,66.26,59.34,40.66,94.22
+P84,Bosque siempreverde templado interior de Nothofagus nitida - Podocarpus nubigenus,89763,25307,64456,25586,55754,34009,48434,28.19,71.81,28.50,62.11,37.89,53.96
+P85,Bosque siempreverde templado interior de Nothofagus betuloides / Desfontainia fulgens,78738,43492,35246,1822,58091,20647,2731,55.24,44.76,2.31,73.78,26.22,3.47
+P86,Bosque siempreverde templado andino de Nothofagus betuloides - Laureliopsis philippiana,23062,12614,10448,241,19642,3420,21,54.70,45.30,1.05,85.17,14.83,0.09
+P87,Bosque siempreverde templado andino de Nothofagus betuloides / Chusquea macrostachya,104678,24724,79954,21132,60052,44626,21801,23.62,76.38,20.19,57.37,42.63,20.83
+P88,Bosque mixto templado andino de Nothofagus betuloides / Berberis ilicifolia,40444,11000,29444,19435,19721,20723,43706,27.20,72.80,48.05,48.76,51.24,108.07
+P89,Bosque mixto templado-antiboreal andino de Nothofagus betuloides - Nothofagus pumilio,60856,10604,50252,24324,19489,41367,21786,17.42,82.58,39.97,32.02,67.98,35.80
+P90,Bosque siempreverde antiboreal costero de Nothofagus betuloides - Embothrium coccineum,65867,16230,49637,41617,37473,28394,43267,24.64,75.36,63.18,56.89,43.11,65.69
+P91,Bosque siempreverde templado-antiboreal costero de Nothofagus betuloides - Drimys winteri,141611,29040,112571,38205,62594,79017,45744,20.51,79.49,26.98,44.20,55.80,32.30
+P92,Matorral siempreverde templado costero de Pilgerodendron uviferum - Nothofagus nitida,19951,5019,14932,12065,6196,13755,21095,25.16,74.84,60.47,31.06,68.94,105.73
+P93,Turbera templada costera de Donatia fascicularis - Oreobolus obtusangulus,115422,42151,73271,2620,71195,44227,4515,36.52,63.48,2.27,61.68,38.32,3.91
+P94,Turbera antiboreal costera de Astelia pumila - Donatia fascicularis,117442,20102,97340,24312,47719,69723,25989,17.12,82.88,20.70,40.63,59.37,22.13
+P95,Turbera templada-antiboreal costera de Bolax caespitosus - Phyllachne uliginosa,53245,23210,30035,6386,34070,19175,7422,43.59,56.41,11.99,63.99,36.01,13.94
+P96,Turbera templada-antiboreal interior de Sphagnum magellanicum / Schoenus antarcticus,137212,34983,102229,45968,71158,66054,34741,25.50,74.50,33.50,51.86,48.14,25.32
+P97,Matorral bajo tropical andino de Fabiana ramulosa - Diplostephium meyenii,21053,9164,11889,7181,16079,4974,9027,43.53,56.47,34.11,76.37,23.63,42.88
+P98,Matorral bajo tropical andino de Parastrephia lucida - Azorella compacta,15103,13105,1998,1053,15088,15,610,86.77,13.23,6.97,99.90,0.10,4.04
+P99,Matorral bajo tropical andino de Parastrephia lucida / Festuca orthophylla,16769,13456,3313,368,16221,548,227,80.24,19.76,2.19,96.73,3.27,1.35
+P100,Matorral bajo tropical andino de Parastrephia lepidophylla - P. qudrangularis,23573,14245,9328,2501,21503,2070,1185,60.43,39.57,10.61,91.22,8.78,5.03
+P101,Matorral bajo tropical andino de Azorella compacta - Pycnophyllum molle,12120,10266,1854,82,3291,944,13453,84.70,15.30,0.68,27.15,7.79,111.00
+P102,Matorral bajo tropical andino de Fabiana denudata - Chuquiraga atacamensis,23937,17914,6023,10529,23613,324,7265,74.84,25.16,43.99,98.65,1.35,30.35
+P103,Matorral bajo tropical andino de Fabiana squamata / Festuca chrysophylla,23345,17189,6156,6533,22802,543,1310,73.63,26.37,27.98,97.67,2.33,5.61
+P104,Matorral bajo tropical andino de Fabiana bryoides - Parastrephia quadrangularis,66922,23591,43331,30239,39740,27182,35554,35.25,64.75,45.19,59.38,40.62,53.13
+P105,Matorral bajo tropical andino de Mulinum crassifolium - Urbania pappigera,59232,30584,28648,9681,48585,10647,6996,51.63,48.37,16.34,82.02,17.98,11.81
+P106,Matorral bajo tropical andino de Artemisia copa / Jarava frigida,19903,16789,3114,15026,19890,13,7829,84.35,15.65,75.50,99.93,0.07,39.34
+P107,Matorral bajo tropical andino de Adesmia frigida / Jarava frigida,24645,18661,5984,4824,24329,316,2967,75.72,24.28,19.57,98.72,1.28,12.04
+P108,Matorral bajo tropical-mediterráneo andino de Adesmia hystrix - Ephedra breana,53674,14605,39069,28434,16131,37543,62772,27.21,72.79,52.98,30.05,69.95,116.95
+P109,Matorral bajo tropical-mediterráneo andino de Adesmia subterranea - Adesmia echinus,37063,16826,20237,16737,24885,12178,25785,45.40,54.60,45.16,67.14,32.86,69.57
+P110,Matorral bajo mediterráneo costero de Chuquiraga oppositifolia - Mulinum spinosum,4936,2588,1647,8308,3291,944,13453,52.43,33.37,168.31,66.67,19.12,272.55
+P111,Matorral bajo mediterráneo andino de Chuquiraga oppositifolia - Nardophyllum lanatum,23065,4847,4144,4442,6500,2491,3404,21.01,17.97,19.26,28.18,10.80,14.76
+P112,Matorral bajo mediterráneo andino de Laretia acaulis - Berberis empetrifolia,40869,16489,4928,9189,19733,1684,10265,40.35,12.06,22.48,48.28,4.12,25.12
+P113,Matorral bajo mediterráneo andino de Chuquiraga oppositifolia - Discaria articulata,16544,81,4613,24111,278,4416,35052,0.49,27.88,145.74,1.68,26.69,211.87
+P114,Matorral bajo templado andino de Discaria chacaye / Berberis empetrifolia,24780,5733,381,8057,5770,344,7357,23.14,1.54,32.51,23.28,1.39,29.69
+P115,Matorral bajo templado andino de Adesmia longipes - Senecio bipontinii,49375,24829,19349,14405,30227,13951,12077,50.29,39.19,29.17,61.22,28.26,24.46
+P116,Matorral bajo antiboreal andino de Bolax gummifera - Azorella selago,34807,10670,2597,2832,12821,446,1262,30.65,7.46,8.14,36.83,1.28,3.63
+P117,Herbazal tropical-mediterráneo andino de Chaetanthera sphaeroidalis,53407,1911,7231,11766,4916,4226,11079,3.58,13.54,22.03,9.20,7.91,20.74
+P118,Herbazal mediterráneo andino de Nastanthus spathulatus - Menonvillea spathulata,26468,14651,17027,20039,11477,20201,32694,55.35,64.33,75.71,43.36,76.32,123.52
+P119,Herbazal mediterráneo andino de Oxalis adenophylla - Pozoa coriacea,10745,6986,8457,14780,4498,10945,14190,65.02,78.71,137.55,41.86,101.86,132.06
+P120,Herbazal templado andino de Nassauvia dentata - Senecio portalesianus,102354,49258,53096,10338,78585,23769,10859,48.13,51.87,10.10,76.78,23.22,10.61
+P121,Herbazal antiboreal andino de Nassauvia pygmaea - N. lagascae,44639,19968,24671,7818,31265,13374,2361,44.73,55.27,17.51,70.04,29.96,5.29
+P122,Estepa mediterránea-templada oriental de Festuca pallescens / Mulinum spinosum,38209,8243,29966,34982,14893,23316,44283,21.57,78.43,91.55,38.98,61.02,115.90
+P123,Estepa mediterránea oriental de Festuca gracillima,12351,4827,7524,1129,9399,2952,1359,39.08,60.92,9.14,76.10,23.90,11.00
+P124,Estepa mediterránea-templada oriental de Festuca gracillima / Mulinum spinosum,19862,4973,14889,11169,6878,12984,11426,25.04,74.96,56.23,34.63,65.37,57.53
+P125,Estepa mediterránea-templada oriental de Festuca gracillima / Chiliotrichum diffusum,31426,8001,23425,11946,8818,22608,5213,25.46,74.54,38.01,28.06,71.94,16.59

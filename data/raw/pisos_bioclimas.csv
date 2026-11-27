@@ -1,0 +1,186 @@
+ID,Codigo,Nombre,Formacion,Bioclima
+1,P1,Desierto tropical interior con vegetación escasa,Desierto,Tropical Hiperdesértico
+2,P2,Dunas tropicales costeras de Tillandsia landbeckii - T. marconae,Dunas de aerófitos,Tropical Hiperdesértico
+3,P3,Herbazal efímero tropical costero de Nolana adansonii - N. lycioides,Herbazal efímero,Tropical Hiperdesértico
+4,P4,Matorral desértico tropical interior Malesherbia auristipulata - Tarasa operculata,Matorral desértico,Tropical Desértico
+4,P4,Matorral desértico tropical interior Malesherbia auristipulata - Tarasa operculata,Matorral desértico,Tropical Hiperdesértico
+5,P5,Matorral desértico tropical interior de Atriplex atacamensis - Tessaria absinthioides,Matorral desértico,Tropical Desértico
+5,P5,Matorral desértico tropical interior de Atriplex atacamensis - Tessaria absinthioides,Matorral desértico,Tropical Hiperdesértico
+6,P6,Matorral desértico tropical costero de Nolana sedifolia / Eulychnia iquiquensis,Matorral desértico,Tropical Hiperdesértico
+7,P7,Matorral desértico tropical-mediterráneo costero de Ephedra breana / Eulychnia iquiquensis,Matorral desértico,Mediterráneo Hiperdesértico
+7,P7,Matorral desértico tropical-mediterráneo costero de Ephedra breana / Eulychnia iquiquensis,Matorral desértico,Tropical Hiperdesértico
+8,P8,Matorral desértico tropical-mediterráneo costero de Copiapoa boliviana - Heliotropium pycnophyllum,Matorral desértico,Mediterráneo Hiperdesértico
+9,P9,Matorral desértico mediterráneo costero de Gypothamnium pinifolium - Heliotropium pycnophyllum,Matorral desértico,Mediterráneo Hiperdesértico
+10,P10,Matorral desértico mediterráneo costero de Euphorbia lactiflua / Eulychnia iquiquensis,Matorral desértico,Mediterráneo Hiperdesértico
+11,P11,Matorral desértico mediterráneo costero de Euphorbia lactiflua / Eulychnia saint-pieana,Matorral desértico,Mediterráneo Hiperdesértico
+12,P12,Matorral desértico mediterráneo interior de Oxyphyllum ulicinum - Gymnophyton foliosum,Matorral desértico,Mediterráneo Hiperdesértico
+13,P13,Matorral desértico mediterráneo costero de Heliotropium floridum - Atriplex clivicola,Matorral desértico,Mediterráneo Desértico-Oceánico
+13,P13,Matorral desértico mediterráneo costero de Heliotropium floridum - Atriplex clivicola,Matorral desértico,Mediterráneo Hiperdesértico
+14,P14,Matorral desértico mediterráneo costero de Oxalis virgosa / Eulychnia breviflora,Matorral desértico,Mediterráneo Desértico-Oceánico
+14,P14,Matorral desértico mediterráneo costero de Oxalis virgosa / Eulychnia breviflora,Matorral desértico,Mediterráneo Hiperdesértico
+15,P15,Matorral desértico tropical-mediterráneo interior de Skytanthus acutus - Atriplex deserticola,Matorral desértico,Mediterráneo Desértico-Oceánico
+15,P15,Matorral desértico tropical-mediterráneo interior de Skytanthus acutus - Atriplex deserticola,Matorral desértico,Mediterráneo Hiperdesértico
+15,P15,Matorral desértico tropical-mediterráneo interior de Skytanthus acutus - Atriplex deserticola,Matorral desértico,Tropical Hiperdesértico
+16,P16,Matorral desértico tropical interior de Huidobria chilensis - Nolana leptophylla,Matorral desértico,Tropical Hiperdesértico
+17,P17,Matorral desértico mediterráneo costero de Oxalis virgosa - Heliotropium stenophyllum,Matorral desértico,Mediterráneo Desértico-Oceánico
+18,P18,Matorral desértico mediterráneo interior de Adesmia argentea - Bulnesia chilensis,Matorral desértico,Mediterráneo Desértico-Oceánico
+19,P19,Matorral desértico mediterráneo interior de Heliotropium stenophyllum - Flourensia thurifera,Matorral desértico,Mediterráneo Desértico-Oceánico
+20,P20,Matorral desértico mediterráneo interior de Flourensia thurifera - Colliguaja odorifera,Matorral desértico,Mediterráneo Desértico-Oceánico
+20,P20,Matorral desértico mediterráneo interior de Flourensia thurifera - Colliguaja odorifera,Matorral desértico,Mediterráneo Xérico-Oceánico
+21,P21,Matorral desértico mediterráneo costero de Bahia ambrosioides / Puya chilensis,Matorral desértico,Mediterráneo Desértico-Oceánico
+21,P21,Matorral desértico mediterráneo costero de Bahia ambrosioides / Puya chilensis,Matorral desértico,Mediterráneo Xérico-Oceánico
+22,P22,Matorral bajo desértico tropical interior de Adesmia atacamensis - Cistanthe salsoloides,Matorral bajo desértico,Tropical Desértico
+22,P22,Matorral bajo desértico tropical interior de Adesmia atacamensis - Cistanthe salsoloides,Matorral bajo desértico,Tropical Hiperdesértico
+23,P23,Matorral bajo desértico tropical andino de Atriplex imbricata - Acantholippia deserticola,Matorral bajo desértico,Tropical Desértico
+23,P23,Matorral bajo desértico tropical andino de Atriplex imbricata - Acantholippia deserticola,Matorral bajo desértico,Tropical Hiperdesértico
+23,P23,Matorral bajo desértico tropical andino de Atriplex imbricata - Acantholippia deserticola,Matorral bajo desértico,Tropical Xérico
+24,P24,Matorral bajo desértico tropical interior de Nolana leptophylla - Cistanthe salsoloides,Matorral bajo desértico,Tropical Hiperdesértico
+25,P25,Matorral bajo desértico tropical andino de Atriplex imbricata,Matorral bajo desértico,Tropical Desértico
+25,P25,Matorral bajo desértico tropical andino de Atriplex imbricata,Matorral bajo desértico,Tropical Hiperdesértico
+26,P26,Matorral bajo desértico mediterráneo andino de Senecio proteus - Haplopappus baylahuen,Matorral bajo desértico,Mediterráneo Desértico-Oceánico
+27,P27,Matorral espinoso mediterráneo interior de Trevoa quinquinervia - Colliguaja odorifera,Matorral espinoso,Mediterráneo Pluviestacional-Oceánico
+27,P27,Matorral espinoso mediterráneo interior de Trevoa quinquinervia - Colliguaja odorifera,Matorral espinoso,Mediterráneo Xérico-Oceánico
+28,P28,Matorral espinoso mediterráneo interior de Puya coerulea - Colliguaja odorifera,Matorral espinoso,Mediterráneo Pluviestacional-Oceánico
+29,P29,Bosque espinoso tropical interior de Prosopis tamarugo / Tessaria absinthiodes,Bosque espinoso,Tropical Hiperdesértico
+30,P30,Bosque espinoso tropical interior de Geoffroea decorticans - Prosopis alba,Bosque espinoso,Tropical Hiperdesértico
+31,P31,Bosque espinoso tropical andino de Browningia candelaris - Corryocactus brevistylus,Bosque espinoso,Tropical Desértico
+32,P32,Bosque espinoso mediterráneo interior de Acacia caven - Prosopis chilensis,Bosque espinoso,Mediterráneo Pluviestacional-Oceánico
+32,P32,Bosque espinoso mediterráneo interior de Acacia caven - Prosopis chilensis,Bosque espinoso,Mediterráneo Xérico-Oceánico
+33,P33,Bosque espinoso mediterráneo andino de Acacia caven / Baccharis paniculata,Bosque espinoso,Mediterráneo Pluviestacional-Oceánico
+33,P33,Bosque espinoso mediterráneo andino de Acacia caven / Baccharis paniculata,Bosque espinoso,Mediterráneo Xérico-Oceánico
+34,P34,Bosque espinoso mediterráneo costero de Acacia caven - Maytenus boaria,Bosque espinoso,Mediterráneo Pluviestacional-Oceánico
+35,P35,Bosque espinoso mediterráneo interior de Acacia caven - Lithraea caustica,Bosque espinoso,Mediterráneo Pluviestacional-Oceánico
+36,P36,Matorral arborescente esclerofilo mediterráneo costero de Peumus boldus - Schinus latifolia,Matorral esclerofilo,Mediterráneo Xérico-Oceánico
+37,P37,Matorral arborescente esclerofilo mediterráneo interior Quillaja saponaria / Porlieria chilensis,Matorral esclerofilo,Mediterráneo Pluviestacional-Oceánico
+37,P37,Matorral arborescente esclerofilo mediterráneo interior Quillaja saponaria / Porlieria chilensis,Matorral esclerofilo,Mediterráneo Xérico-Oceánico
+38,P38,Bosque esclerofilo mediterráneo andino de Kageneckia angustifolia / Guindilia trinervis,Bosque esclerofilo,Mediterráneo Pluviestacional-Oceánico
+38,P38,Bosque esclerofilo mediterráneo andino de Kageneckia angustifolia / Guindilia trinervis,Bosque esclerofilo,Mediterráneo Xérico-Oceánico
+39,P39,Bosque esclerofilo mediterráneo costero de Cryptocarya alba - Peumus boldus,Bosque esclerofilo,Mediterráneo Pluviestacional-Oceánico
+39,P39,Bosque esclerofilo mediterráneo costero de Cryptocarya alba - Peumus boldus,Bosque esclerofilo,Mediterráneo Xérico-Oceánico
+40,P40,Bosque esclerofilo mediterráneo costero de Lithraea caustica - Cryptocarya alba,Bosque esclerofilo,Mediterráneo Pluviestacional-Oceánico
+40,P40,Bosque esclerofilo mediterráneo costero de Lithraea caustica - Cryptocarya alba,Bosque esclerofilo,Mediterráneo Xérico-Oceánico
+41,P41,Bosque esclerofilo mediterráneo andino de Quillaja saponaria - Lithraea caustica,Bosque esclerofilo,Mediterráneo Pluviestacional-Oceánico
+42,P42,Bosque esclerofilo mediterráneo costero de Lithraea caustica - Azara integrifolia,Bosque esclerofilo,Mediterráneo Pluviestacional-Oceánico
+43,P43,Bosque esclerofilo mediterráneo interior de Lithraea caustica - Peumus boldus,Bosque esclerofilo,Mediterráneo Pluviestacional-Oceánico
+44,P44,Bosque esclerofilo mediterráneo andino de Lithraea caustica - Lomatia hirsuta,Bosque esclerofilo,Mediterráneo Pluviestacional-Oceánico
+45,P45,Bosque esclerofilo psamófilo mediterráneo interior de Quillaja saponaria / Fabiana imbricata,Bosque esclerofilo,Mediterráneo Pluviestacional-Oceánico
+46,P46,Bosque caducifolio mediterráneo costero de Nothofagus macrocarpa / Ribes punctatum,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+47,P47,Bosque caducifolio mediterráneo interior de Nothofagus obliqua - Cryptocarya alba,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+48,P48,Bosque caducifolio mediterráneo  andino de Nothofagus obliqua - Austrocedrus chilensis,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+49,P49,Bosque caducifolio mediterráneo costero de Nothofagus glauca - Azara petiolaris,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+50,P50,Bosque caducifolio mediterráneo costero de Nothofagus glauca - Persea lingue,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+51,P51,Bosque caducifolio mediterráneo andino de Nothofagus glauca - N. obliqua,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+52,P52,Bosque caducifolio mediterráneo costero de Nothofagus obliqua - Gomortega keule,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+53,P53,Bosque caducifolio mediterráneo de Nothofagus obliqua - Persea lingue,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+54,P54,Bosque caducifolio templado de Nothofagus obliqua - Laurelia sempervirens,Bosque caducifolio,Templado Hiperoceánico
+55,P55,Bosque mixto mediterráneo costero de Nothofagus dombeyi - N. obliqua,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+56,P56,Bosque caducifolio templado costero de Nothofagus alpina - Persea lingue,Bosque caducifolio,Templado Hiperoceánico
+57,P57,Bosque caducifolio mediterráneo-templado andino de Nothofagus alpina - N. obliqua,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+57,P57,Bosque caducifolio mediterráneo-templado andino de Nothofagus alpina - N. obliqua,Bosque caducifolio,Templado Oceánico
+58,P58,Bosque caducifolio templado andino de Nothofagus alpina - Dasyphyllum diacanthoides,Bosque caducifolio,Templado Hiperoceánico
+58,P58,Bosque caducifolio templado andino de Nothofagus alpina - Dasyphyllum diacanthoides,Bosque caducifolio,Templado Oceánico
+59,P59,Bosque caducifolio templado andino de Nothofagus alpina - N. dombeyi,Bosque caducifolio,Templado Hiperoceánico
+59,P59,Bosque caducifolio templado andino de Nothofagus alpina - N. dombeyi,Bosque caducifolio,Templado Oceánico
+60,P60,Bosque caducifolio mediterráneo-templado andino de Nothofagus pumilio - N. obliqua,Bosque caducifolio,Mediterráneo Pluviestacional-Oceánico
+60,P60,Bosque caducifolio mediterráneo-templado andino de Nothofagus pumilio - N. obliqua,Bosque caducifolio,Templado Oceánico
+61,P61,Bosque caducifolio templado andino de Nothofagus pumilio - Araucaria araucana,Bosque caducifolio,Templado Hiperoceánico
+61,P61,Bosque caducifolio templado andino de Nothofagus pumilio - Araucaria araucana,Bosque caducifolio,Templado Oceánico
+62,P62,Bosque caducifolio templado andino de Nothofagus pumilio / Drimys andina,Bosque caducifolio,Templado Hiperoceánico
+62,P62,Bosque caducifolio templado andino de Nothofagus pumilio / Drimys andina,Bosque caducifolio,Templado Oceánico
+63,P63,Bosque caducifolio templado andino de Nothofagus pumilio / Berberis ilicifolia,Bosque caducifolio,Templado Hiperoceánico
+63,P63,Bosque caducifolio templado andino de Nothofagus pumilio / Berberis ilicifolia,Bosque caducifolio,Templado Oceánico
+64,P64,Bosque caducifolio templado andino de Nothofagus pumilio / Azara alpina,Bosque caducifolio,Templado Oceánico
+65,P65,Bosque caducifolio templado andino de Nothofagus pumilio / Ribes cucullatum,Bosque caducifolio,Templado Hiperoceánico
+66,P66,Bosque caducifolio templado-antiboreal andino de Nothofagus pumilio / Maytenus disticha,Bosque caducifolio,Boreal Hiperoceánico
+66,P66,Bosque caducifolio templado-antiboreal andino de Nothofagus pumilio / Maytenus disticha,Bosque caducifolio,Templado Hiperoceánico
+67,P67,Matorral caducifolio templado andino de Nothofagus antarctica,Matorral caducifolio,Templado Hiperoceánico
+68,P68,Matorral caducifolio templado andino de Nothofagus antarctica / Empetrum rubrum,Matorral caducifolio,Templado Hiperoceánico
+69,P69,Matorral arborescente caducifolio mediterráneo-templado oriental de Nothofagus antarctica / Berberis microphylla,Matorral caducifolio,Mediterráneo Pluviestacional-Oceánico
+69,P69,Matorral arborescente caducifolio mediterráneo-templado oriental de Nothofagus antarctica / Berberis microphylla,Matorral caducifolio,Templado Oceánico
+70,P70,Matorral arborescente caducifolio templado-antiboreal andino de Nothofagus antarctica / Chiliotrichum diffusum,Matorral caducifolio,Boreal Hiperoceánico
+70,P70,Matorral arborescente caducifolio templado-antiboreal andino de Nothofagus antarctica / Chiliotrichum diffusum,Matorral caducifolio,Templado Hiperoceánico
+71,P71,Bosque laurifolio templado costero de Aextoxicon punctatum - Laurelia sempervirens,Bosque laurifolio,Templado Hiperoceánico
+72,P72,Bosque laurifolio templado costero de Weinmannia trichosperma - Laureliopsis philippiana,Bosque laurifolio,Templado Hiperoceánico
+73,P73,Bosque laurifolio templado interior de Nothofagus dombeyi - Eucryphia cordifolia,Bosque laurifolio,Templado Hiperoceánico
+74,P74,Bosque resinoso templado costero de Araucaria araucana,Bosque resinoso de coníferas,Templado Hiperoceánico
+75,P75,Bosque resinoso templado andino de Araucaria araucana - Nothofagus dombeyi,Bosque resinoso de coníferas,Templado Hiperoceánico
+75,P75,Bosque resinoso templado andino de Araucaria araucana - Nothofagus dombeyi,Bosque resinoso de coníferas,Templado Oceánico
+76,P76,Bosque resinoso mediterráneo-templado andino de Araucaria araucana / Festuca scabriuscula,Bosque resinoso de coníferas,Mediterráneo Pluviestacional-Oceánico
+76,P76,Bosque resinoso mediterráneo-templado andino de Araucaria araucana / Festuca scabriuscula,Bosque resinoso de coníferas,Templado Oceánico
+77,P77,Bosque resinoso templado costero de Fitzroya cupressoides,Bosque resinoso de coníferas,Templado Hiperoceánico
+78,P78,Bosque resinoso templado andino de Fitzroya cupressoides,Bosque resinoso de coníferas,Templado Hiperoceánico
+78,P78,Bosque resinoso templado andino de Fitzroya cupressoides,Bosque resinoso de coníferas,Templado Oceánico
+79,P79,Bosque resinoso templado costero de Pilgerodendron uviferum - Tepualia stipularis,Bosque resinoso de coníferas,Templado Hiperoceánico
+80,P80,Bosque resinoso templado costero de Pilgerodendron uviferum / Astelia pumila,Bosque resinoso de coníferas,Templado Hiperoceánico
+81,P81,Bosque siempreverde templado andino de Nothofagus dombeyi / Gaultheria phillyreifolia,Bosque siempreverde,Templado Hiperoceánico
+81,P81,Bosque siempreverde templado andino de Nothofagus dombeyi / Gaultheria phillyreifolia,Bosque siempreverde,Templado Oceánico
+82,P82,Bosque siempreverde templado andino de Nothofagus dombeyi - Saxegothaea conspicua,Bosque siempreverde,Templado Hiperoceánico
+83,P83,Bosque siempreverde templado andino de Austrocedrus chilensis - Nothofagus dombeyi,Bosque siempreverde,Templado Oceánico
+84,P84,Bosque siempreverde templado interior de Nothofagus nitida - Podocarpus nubigenus,Bosque siempreverde,Templado Hiperoceánico
+85,P85,Bosque siempreverde templado interior de Nothofagus betuloides / Desfontainia fulgens,Bosque siempreverde,Templado Hiperoceánico
+86,P86,Bosque siempreverde templado andino de Nothofagus betuloides - Laureliopsis philippiana,Bosque siempreverde,Templado Hiperoceánico
+87,P87,Bosque siempreverde templado andino de Nothofagus betuloides / Chusquea macrostachya,Bosque siempreverde,Templado Hiperoceánico
+87,P87,Bosque siempreverde templado andino de Nothofagus betuloides / Chusquea macrostachya,Bosque siempreverde,Templado Oceánico
+88,P88,Bosque mixto templado andino de Nothofagus betuloides / Berberis ilicifolia,Bosque siempreverde,Templado Hiperoceánico
+88,P88,Bosque mixto templado andino de Nothofagus betuloides / Berberis ilicifolia,Bosque siempreverde,Templado Oceánico
+89,P89,Bosque mixto templado-antiboreal andino de Nothofagus betuloides - Nothofagus pumilio,Bosque siempreverde,Boreal Hiperoceánico
+89,P89,Bosque mixto templado-antiboreal andino de Nothofagus betuloides - Nothofagus pumilio,Bosque siempreverde,Templado Hiperoceánico
+90,P90,Bosque siempreverde templado-antiboreal costero de Nothofagus betuloides - Embothrium coccineum,Bosque siempreverde,Boreal Hiperoceánico
+90,P90,Bosque siempreverde templado-antiboreal costero de Nothofagus betuloides - Embothrium coccineum,Bosque siempreverde,Templado Hiperoceánico
+91,P91,Bosque siempreverde templado-antiboreal costero de Nothofagus betuloides - Drimys winteri,Bosque siempreverde,Boreal Hiperoceánico
+91,P91,Bosque siempreverde templado-antiboreal costero de Nothofagus betuloides - Drimys winteri,Bosque siempreverde,Templado Hiperoceánico
+92,P92,Matorral siempreverde templado costero de Pilgerodendron uviferum - Nothofagus nitida,Matorral siempreverde,Templado Hiperoceánico
+93,P93,Turbera templada costera de Donatia fascicularis - Oreobolus obtusangulus,Turbera,Templado Hiperoceánico
+94,P94,Turbera antiboreal costera de Astelia pumila - Donatia fascicularis,Turbera,Boreal Hiperoceánico
+95,P95,Turbera antiboreal costera de Bolax caespitosus - Phyllachne uliginosa,Turbera,Boreal Hiperoceánico
+96,P96,Turbera templada-antiboreal interior de Sphagnum magellanicum / Schoenus antarcticus,Turbera,Boreal Hiperoceánico
+96,P96,Turbera templada-antiboreal interior de Sphagnum magellanicum / Schoenus antarcticus,Turbera,Templado Hiperoceánico
+97,P97,Matorral bajo tropical andino de Fabiana ramulosa - Diplostephium meyenii,Matorral bajo de altitud,Tropical Desértico
+97,P97,Matorral bajo tropical andino de Fabiana ramulosa - Diplostephium meyenii,Matorral bajo de altitud,Tropical Xérico
+98,P98,Matorral bajo tropical andino de Parastrephia lucida - Azorella compacta,Matorral bajo de altitud,Tropical Pluviestacional
+99,P99,Matorral bajo tropical andino de Parastrephia lucida / Festuca orthophylla,Matorral bajo de altitud,Tropical Pluviestacional
+100,P100,Matorral bajo tropical andino de Parastrephia lepidophylla - P. qudrangularis,Matorral bajo de altitud,Tropical Pluviestacional
+100,P100,Matorral bajo tropical andino de Parastrephia lepidophylla - P. qudrangularis,Matorral bajo de altitud,Tropical Xérico
+101,P101,Matorral bajo tropical andino de Azorella compacta - Pycnophyllum molle,Matorral bajo de altitud,Tropical Pluviestacional
+102,P102,Matorral bajo tropical andino de Fabiana denudata - Chuquiraga atacamensis,Matorral bajo de altitud,Tropical Desértico
+103,P103,Matorral bajo tropical andino de Fabiana squamata / Festuca chrysophylla,Matorral bajo de altitud,Tropical Desértico
+103,P103,Matorral bajo tropical andino de Fabiana squamata / Festuca chrysophylla,Matorral bajo de altitud,Tropical Xérico
+104,P104,Matorral bajo tropical andino de Fabiana bryoides - Parastrephia quadrangularis,Matorral bajo de altitud,Tropical Desértico
+105,P105,Matorral bajo tropical andino de Mulinum crassifolium - Urbania pappigera,Matorral bajo de altitud,Tropical Desértico
+105,P105,Matorral bajo tropical andino de Mulinum crassifolium - Urbania pappigera,Matorral bajo de altitud,Tropical Xérico
+106,P106,Matorral bajo tropical andino de Artemisia copa / Jarava frigida,Matorral bajo de altitud,Tropical Desértico
+106,P106,Matorral bajo tropical andino de Artemisia copa / Jarava frigida,Matorral bajo de altitud,Tropical Hiperdesértico
+107,P107,Matorral bajo tropical andino de Adesmia frigida / Jarava frigida,Matorral bajo de altitud,Tropical Desértico
+107,P107,Matorral bajo tropical andino de Adesmia frigida / Jarava frigida,Matorral bajo de altitud,Tropical Hiperdesértico
+108,P108,Matorral bajo tropical-mediterráneo andino de Adesmia hystrix - Ephedra breana,Matorral bajo de altitud,Mediterráneo Desértico-Oceánico
+108,P108,Matorral bajo tropical-mediterráneo andino de Adesmia hystrix - Ephedra breana,Matorral bajo de altitud,Tropical Desértico
+108,P108,Matorral bajo tropical-mediterráneo andino de Adesmia hystrix - Ephedra breana,Matorral bajo de altitud,Tropical Xérico
+109,P109,Matorral bajo tropical andino de Adesmia subterranea - Adesmia echinus,Matorral bajo de altitud,Tropical Desértico
+109,P109,Matorral bajo tropical andino de Adesmia subterranea - Adesmia echinus,Matorral bajo de altitud,Tropical Xérico
+110,P110,Matorral bajo mediterráneo costero de Chuquiraga oppositifolia - Mulinum spinosum,Matorral bajo de altitud,Mediterráneo Pluviestacional-Oceánico
+111,P111,Matorral bajo mediterráneo andino de Chuquiraga oppositifolia - Nardophyllum lanatum,Matorral bajo de altitud,Mediterráneo Pluviestacional-Oceánico
+112,P112,Matorral bajo mediterráneo andino de Laretia acaulis - Berberis empetrifolia,Matorral bajo de altitud,Mediterráneo Pluviestacional-Oceánico
+113,P113,Matorral bajo mediterráneo andino de Chuquiraga oppositifolia - Discaria articulata,Matorral bajo de altitud,Mediterráneo Pluviestacional-Oceánico
+114,P114,Matorral bajo templado andino de Discaria chacaye / Berberis empetrifolia,Matorral bajo de altitud,Templado Oceánico
+115,P115,Matorral bajo templado andino de Adesmia longipes - Senecio bipontinii,Matorral bajo de altitud,Templado Hiperoceánico
+115,P115,Matorral bajo templado andino de Adesmia longipes - Senecio bipontinii,Matorral bajo de altitud,Templado Oceánico
+116,P116,Matorral bajo antiboreal andino de Bolax gummifera - Azorella selago,Matorral bajo de altitud,Boreal Hiperoceánico
+117,P117,Herbazal tropical andino de Chaetanthera sphaeroidalis,Herbazal de altitud,Tropical Desértico
+117,P117,Herbazal tropical andino de Chaetanthera sphaeroidalis,Herbazal de altitud,Tropical Pluviestacional
+117,P117,Herbazal tropical andino de Chaetanthera sphaeroidalis,Herbazal de altitud,Tropical Xérico
+118,P118,Herbazal mediterráneo andino de Nastanthus spathulatus - Menonvillea spathulata,Herbazal de altitudl,Mediterráneo Pluviestacional-Oceánico
+119,P119,Herbazal mediterráneo andino de Oxalis adenophylla - Pozoa coriacea,Herbazal de altitud,Mediterráneo Pluviestacional-Oceánico
+120,P120,Herbazal templado andino de Nassauvia dentata - Senecio portalesianus,Herbazal de altitud,Templado Hiperoceánico
+120,P120,Herbazal templado andino de Nassauvia dentata - Senecio portalesianus,Herbazal de altitud,Templado Oceánico
+121,P121,Herbazal antiboreal andino de Nassauvia pygmaea - N. lagascae,Herbazal de altitud,Boreal Hiperoceánico
+122,P122,Estepa mediterránea-templada oriental de Festuca pallescens / Mulinum spinosum,Estepas y Pastizales,Mediterráneo Pluviestacional-Oceánico
+122,P122,Estepa mediterránea-templada oriental de Festuca pallescens / Mulinum spinosum,Estepas y Pastizales,Templado Oceánico
+123,P123,Estepa mediterránea-templada oriental de Festuca gracillima,Estepas y Pastizales,Mediterráneo Pluviestacional-Oceánico
+123,P123,Estepa mediterránea-templada oriental de Festuca gracillima,Estepas y Pastizales,Templado Xérico
+123,P123,Estepa mediterránea-templada oriental de Festuca gracillima,Estepas y Pastizales,Templado Hiperoceánico
+124,P124,Estepa mediterránea-templada oriental de Festuca gracillima / Mulinum spinosum,Estepas y Pastizales,Mediterráneo Pluviestacional-Oceánico
+124,P124,Estepa mediterránea-templada oriental de Festuca gracillima / Mulinum spinosum,Estepas y Pastizales,Templado Hiperoceánico
+124,P124,Estepa mediterránea-templada oriental de Festuca gracillima / Mulinum spinosum,Estepas y Pastizales,Templado Oceánico
+125,P125,Estepa templada oriental de Festuca gracillima / Chiliotrichum diffusum,Estepas y Pastizales,Boreal Hiperoceánico
+125,P125,Estepa templada oriental de Festuca gracillima / Chiliotrichum diffusum,Estepas y Pastizales,Templado Hiperoceánico
+
