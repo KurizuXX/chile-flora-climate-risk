@@ -13,7 +13,7 @@ Análisis de la vulnerabilidad de los **125 pisos de vegetación de Chile** (sis
 
 ---
 
-## Estructura
+## Estructura.
 
 ```
 ├── app.py                      # Dashboard Streamlit
