@@ -1,5 +1,7 @@
 # Chile Bioclimate & Vegetation Vulnerability Analysis
 
+**Dashboard interactivo:** [https://chile-flora-vulnerability.streamlit.app/](https://chile-flora-vulnerability.streamlit.app/) &nbsp;·&nbsp; [![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://chile-flora-vulnerability.streamlit.app/)
+
 Análisis de la vulnerabilidad de los **125 pisos de vegetación de Chile** (sistema Luebert & Pliscoff) combinando estado de conservación UICN, proyecciones de nicho climático a 2050 (RCP2.6 / RCP8.5), cobertura de áreas protegidas y ~1.300 registros georreferenciados de vegetación intrazonal/extrazonal.
 
 **Preguntas que responde el proyecto**
@@ -164,7 +166,9 @@ Una tarea multiclase complementaria muestra que las **variables de texto superan
 
 ## Dashboard
 
-`streamlit run app.py` abre un panel con: filtros por **Bioclima**, **Formación** y **Categoría UICN**; el gráfico interactivo de brecha climática vs. protección (umbrales ajustables, tooltip por piso con formación, bioclima, pérdida histórica, expansión y superficie); y un mapa de los registros georreferenciados coloreados por categoría, origen o subcategoría.
+**Versión en línea:** [https://chile-flora-vulnerability.streamlit.app/](https://chile-flora-vulnerability.streamlit.app/)
+
+Para ejecutarlo localmente, `streamlit run app.py` abre un panel con: filtros por **Bioclima**, **Formación** y **Categoría UICN**; el gráfico interactivo de brecha climática vs. protección (umbrales ajustables, tooltip por piso con formación, bioclima, pérdida histórica, expansión y superficie); y un mapa de los registros georreferenciados coloreados por categoría, origen o subcategoría.
 
 ## Referencias de datos
 
