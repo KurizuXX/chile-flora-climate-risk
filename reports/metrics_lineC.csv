@@ -1,0 +1,5 @@
+model,cv,roc_auc,pr_auc,bal_acc
+RandomForest,aleatorio,0.893±0.031,0.759±0.044,0.813±0.034
+RandomForest,espacial,0.775±0.078,0.501±0.146,0.653±0.057
+HistGradBoost,aleatorio,0.883±0.030,0.738±0.042,0.801±0.024
+HistGradBoost,espacial,0.738±0.093,0.460±0.123,0.659±0.125

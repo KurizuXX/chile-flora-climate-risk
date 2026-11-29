@@ -1,0 +1,126 @@
+Codigo_Piso,Nombre_Piso,cluster_vulnerabilidad
+P1,Desierto tropical interior con vegetación escasa,1
+P2,Dunas tropicales costeras de Tillandsia landbeckii - T. marconae,2
+P3,Herbazal efímero tropical costero de Nolana adansonii - N. lycioides,2
+P4,Matorral desértico tropical interior Malesherbia auristipulata - Tarasa operculata,2
+P5,Matorral desértico tropical interior de Atriplex atacamensis - Tessaria absinthioides,2
+P6,Matorral desértico tropical costero de Nolana sedifolia / Eulychnia iquiquensis,2
+P7,Matorral desértico tropical-mediterráneo costero de Ephedra breana / Eulychnia iquiquensis,2
+P8,Matorral desértico tropical-mediterráneo costero de Copiapoa boliviana - Heliotropium pycnophyllum,2
+P9,Matorral desértico mediterráneo costero de Gypothamnium pinifolium - Heliotropium pycnophyllum,1
+P10,Matorral desértico mediterráneo costero de Euphorbia lactiflua / Eulychnia iquiquensis,2
+P11,Matorral desértico mediterráneo costero de Euphorbia lactiflua / Eulychnia saint-pieana,2
+P12,Matorral desértico mediterráneo interior de Oxyphyllum ulicinum - Gymnophyton foliosum,2
+P13,Matorral desértico mediterráneo costero de Heliotropium floridum - Atriplex clivicola,1
+P14,Matorral desértico mediterráneo costero de Oxalis virgosa / Eulychnia breviflora,2
+P15,Matorral desértico tropical-mediterráneo interior de Skytanthus acutus - Atriplex deserticola,2
+P16,Matorral desértico tropical interior de Huidobria chilensis - Nolana leptophylla,2
+P17,Matorral desértico mediterráneo costero de Oxalis virgosa - Heliotropium stenophyllum,1
+P18,Matorral desértico mediterráneo interior de Adesmia argentea - Bulnesia chilensis,1
+P19,Matorral desértico mediterráneo interior de Heliotropium stenophyllum - Flourensia thurifera,1
+P20,Matorral desértico mediterráneo interior de Flourensia thurifera - Colliguaja odorifera,1
+P21,Matorral desértico mediterráneo costero de Bahia ambrosioides / Puya chilensis,1
+P22,Matorral bajo desértico tropical interior de Adesmia atacamensis - Cistanthe salsoloides,2
+P23,Matorral bajo desértico tropical andino de Atriplex imbricata - Acantholippia deserticola,2
+P24,Matorral bajo desértico tropical interior de Nolana leptophylla - Cistanthe salsoloides,2
+P25,Matorral bajo desértico tropical-mediterráneo andino de Atriplex imbricata,2
+P26,Matorral bajo desértico mediterráneo andino de Senecio proteus - Haplopappus baylahuen,2
+P27,Matorral espinoso mediterráneo interior de Trevoa quinquinervia - Colliguaja odorifera,2
+P28,Matorral espinoso mediterráneo interior de Puya coerulea - Colliguaja odorifera,2
+P29,Bosque espinoso tropical interior de Prosopis tamarugo / Tessaria absinthiodes,0
+P30,Bosque espinoso tropical interior de Geoffroea decorticans - Prosopis alba,1
+P31,Bosque espinoso tropical andino de Browningia candelaris - Corryocactus brevistylus,2
+P32,Bosque espinoso mediterráneo interior de Acacia caven - Prosopis chilensis,3
+P33,Bosque espinoso mediterráneo andino de Acacia caven / Baccharis paniculata,3
+P34,Bosque espinoso mediterráneo costero de Acacia caven - Maytenus boaria,3
+P35,Bosque espinoso mediterráneo interior de Acacia caven - Lithraea caustica,3
+P36,Matorral arborescente esclerofilo mediterráneo costero de Peumus boldus - Schinus latifolia,1
+P37,Matorral arborescente esclerofilo mediterráneo interior Quillaja saponaria / Porlieria chilensis,2
+P38,Bosque esclerofilo mediterráneo andino de Kageneckia angustifolia / Guindilia trinervis,2
+P39,Bosque esclerofilo mediterráneo costero de Cryptocarya alba - Peumus boldus,2
+P40,Bosque esclerofilo mediterráneo costero de Lithraea caustica - Cryptocarya alba,3
+P41,Bosque esclerofilo mediterráneo andino de Quillaja saponaria - Lithraea caustica,3
+P42,Bosque esclerofilo mediterráneo costero de Lithraea caustica - Azara integrifolia,3
+P43,Bosque esclerofilo mediterráneo interior de Lithraea caustica - Peumus boldus,3
+P44,Bosque esclerofilo mediterráneo andino de Lithraea caustica - Lomatia hirsuta,3
+P45,Bosque esclerofilo psamófilo mediterráneo interior de Quillaja saponaria / Fabiana imbricata,3
+P46,Bosque caducifolio mediterráneo costero de Nothofagus macrocarpa / Ribes punctatum,1
+P47,Bosque caducifolio mediterráneo interior de Nothofagus obliqua - Cryptocarya alba,3
+P48,Bosque caducifolio mediterráneo-templado andino de Nothofagus obliqua - Austrocedrus chilensis,1
+P49,Bosque caducifolio mediterráneo costero de Nothofagus glauca - Azara petiolaris,3
+P50,Bosque caducifolio mediterráneo costero de Nothofagus glauca - Persea lingue,3
+P51,Bosque caducifolio mediterráneo andino de Nothofagus glauca - N. obliqua,3
+P52,Bosque caducifolio mediterráneo costero de Nothofagus obliqua - Gomortega keule,3
+P53,Bosque caducifolio mediterráneo de Nothofagus obliqua - Persea lingue,3
+P54,Bosque caducifolio templado de Nothofagus obliqua - Laurelia sempervirens,3
+P55,Bosque mixto mediterráneo-templado costero de Nothofagus dombeyi - N. obliqua,3
+P56,Bosque caducifolio templado costero de Nothofagus alpina - Persea lingue,3
+P57,Bosque caducifolio mediterráneo-templado andino de Nothofagus alpina - N. obliqua,1
+P58,Bosque caducifolio templado andino de Nothofagus alpina - Dasyphyllum diacanthoides,3
+P59,Bosque caducifolio templado andino de Nothofagus alpina - N. dombeyi,2
+P60,Bosque caducifolio mediterráneo-templado andino de Nothofagus pumilio - N. obliqua,1
+P61,Bosque caducifolio templado andino de Nothofagus pumilio - Araucaria araucana,2
+P62,Bosque caducifolio templado andino de Nothofagus pumilio / Drimys andina,0
+P63,Bosque caducifolio templado andino de Nothofagus pumilio / Berberis ilicifolia,1
+P64,Bosque caducifolio templado andino de Nothofagus pumilio / Azara alpina,2
+P65,Bosque caducifolio templado andino de Nothofagus pumilio / Ribes cucullatum,0
+P66,Bosque caducifolio templado-antiboreal andino de Nothofagus pumilio / Maytenus disticha,2
+P67,Matorral caducifolio templado andino de Nothofagus antarctica,0
+P68,Matorral caducifolio templado andino de Nothofagus antarctica / Empetrum rubrum,0
+P69,Matorral arborescente caducifolio mediterráneo-templado oriental de Nothofagus antarctica / Berberis microphylla,1
+P70,Matorral arborescente caducifolio templado-antiboreal andino de Nothofagus antarctica / Chiliotrichum diffusum,1
+P71,Bosque laurifolio templado costero de Aextoxicon punctatum - Laurelia sempervirens,3
+P72,Bosque laurifolio templado costero de Weinmannia trichosperma - Laureliopsis philippiana,0
+P73,Bosque laurifolio templado interior de Nothofagus dombeyi - Eucryphia cordifolia,3
+P74,Bosque resinoso templado costero de Araucaria araucana,2
+P75,Bosque resinoso templado andino de Araucaria araucana - Nothofagus dombeyi,2
+P76,Bosque resinoso mediterráneo-templado andino de Araucaria araucana / Festuca scabriuscula,1
+P77,Bosque resinoso templado costero de Fitzroya cupressoides,2
+P78,Bosque resinoso templado andino de Fitzroya cupressoides,0
+P79,Bosque resinoso templado costero de Pilgerodendron uviferum - Tepualia stipularis,0
+P80,Bosque resinoso templado costero de Pilgerodendron uviferum / Astelia pumila,0
+P81,Bosque siempreverde templado andino de Nothofagus dombeyi / Gaultheria phillyreifolia,2
+P82,Bosque siempreverde templado andino de Nothofagus dombeyi - Saxegothaea conspicua,0
+P83,Bosque siempreverde templado andino de Austrocedrus chilensis - Nothofagus dombeyi,2
+P84,Bosque siempreverde templado interior de Nothofagus nitida - Podocarpus nubigenus,2
+P85,Bosque siempreverde templado interior de Nothofagus betuloides / Desfontainia fulgens,0
+P86,Bosque siempreverde templado andino de Nothofagus betuloides - Laureliopsis philippiana,0
+P87,Bosque siempreverde templado andino de Nothofagus betuloides / Chusquea macrostachya,2
+P88,Bosque mixto templado andino de Nothofagus betuloides / Berberis ilicifolia,1
+P89,Bosque mixto templado-antiboreal andino de Nothofagus betuloides - Nothofagus pumilio,1
+P90,Bosque siempreverde antiboreal costero de Nothofagus betuloides - Embothrium coccineum,0
+P91,Bosque siempreverde templado-antiboreal costero de Nothofagus betuloides - Drimys winteri,0
+P92,Matorral siempreverde templado costero de Pilgerodendron uviferum - Nothofagus nitida,0
+P93,Turbera templada costera de Donatia fascicularis - Oreobolus obtusangulus,0
+P94,Turbera antiboreal costera de Astelia pumila - Donatia fascicularis,0
+P95,Turbera templada-antiboreal costera de Bolax caespitosus - Phyllachne uliginosa,0
+P96,Turbera templada-antiboreal interior de Sphagnum magellanicum / Schoenus antarcticus,0
+P97,Matorral bajo tropical andino de Fabiana ramulosa - Diplostephium meyenii,2
+P98,Matorral bajo tropical andino de Parastrephia lucida - Azorella compacta,0
+P99,Matorral bajo tropical andino de Parastrephia lucida / Festuca orthophylla,0
+P100,Matorral bajo tropical andino de Parastrephia lepidophylla - P. qudrangularis,2
+P101,Matorral bajo tropical andino de Azorella compacta - Pycnophyllum molle,0
+P102,Matorral bajo tropical andino de Fabiana denudata - Chuquiraga atacamensis,2
+P103,Matorral bajo tropical andino de Fabiana squamata / Festuca chrysophylla,2
+P104,Matorral bajo tropical andino de Fabiana bryoides - Parastrephia quadrangularis,2
+P105,Matorral bajo tropical andino de Mulinum crassifolium - Urbania pappigera,2
+P106,Matorral bajo tropical andino de Artemisia copa / Jarava frigida,2
+P107,Matorral bajo tropical andino de Adesmia frigida / Jarava frigida,2
+P108,Matorral bajo tropical-mediterráneo andino de Adesmia hystrix - Ephedra breana,1
+P109,Matorral bajo tropical-mediterráneo andino de Adesmia subterranea - Adesmia echinus,2
+P110,Matorral bajo mediterráneo costero de Chuquiraga oppositifolia - Mulinum spinosum,0
+P111,Matorral bajo mediterráneo andino de Chuquiraga oppositifolia - Nardophyllum lanatum,1
+P112,Matorral bajo mediterráneo andino de Laretia acaulis - Berberis empetrifolia,1
+P113,Matorral bajo mediterráneo andino de Chuquiraga oppositifolia - Discaria articulata,1
+P114,Matorral bajo templado andino de Discaria chacaye / Berberis empetrifolia,1
+P115,Matorral bajo templado andino de Adesmia longipes - Senecio bipontinii,0
+P116,Matorral bajo antiboreal andino de Bolax gummifera - Azorella selago,0
+P117,Herbazal tropical-mediterráneo andino de Chaetanthera sphaeroidalis,1
+P118,Herbazal mediterráneo andino de Nastanthus spathulatus - Menonvillea spathulata,1
+P119,Herbazal mediterráneo andino de Oxalis adenophylla - Pozoa coriacea,1
+P120,Herbazal templado andino de Nassauvia dentata - Senecio portalesianus,2
+P121,Herbazal antiboreal andino de Nassauvia pygmaea - N. lagascae,0
+P122,Estepa mediterránea-templada oriental de Festuca pallescens / Mulinum spinosum,1
+P123,Estepa mediterránea oriental de Festuca gracillima,2
+P124,Estepa mediterránea-templada oriental de Festuca gracillima / Mulinum spinosum,1
+P125,Estepa mediterránea-templada oriental de Festuca gracillima / Chiliotrichum diffusum,1
